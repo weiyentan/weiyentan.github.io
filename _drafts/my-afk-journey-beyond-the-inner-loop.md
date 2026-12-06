@@ -99,13 +99,13 @@ For me, the useful question is not simply which model is best. It is what I am a
 
 Another part of this journey has been learning how to use AI when working with another person. ChatGPT works well for much of my individual outer-loop work, but when it comes to bringing an AI into a shared conversation, tools such as OpenClaw, OpenBot and Hermes Agent give us other ways to collaborate.
 
-Rather than each of us having a separate conversation with our own AI and then trying to reconcile the results, Rafael and I can discuss an idea together with an AI participating in the same conversation.
+Rather than each of us having a separate conversation with our own AI and then trying to reconcile the results, my colleague and I can discuss an idea together with an AI participating in the same conversation.
 
 I tend to think of these tools primarily as outer-loop agents. That does not mean they cannot write code. It means that, in my workflow, their greatest value is in helping us investigate, discuss, design and agree on what needs to be done, rather than acting as the primary mechanism for implementing software. I already have an inner loop built around OpenCode and the engineering processes that support it.
 
 One of the things that has become fundamental to the way we work is [Matt Pocock's skills](https://github.com/mattpocock/skills), particularly `grill-with-docs`.
 
-I previously thought about grilling primarily as a way to get the AI aligned with what I wanted. Working with Rafael has made me appreciate that there is another kind of alignment that matters just as much: alignment between the people involved.
+I previously thought about grilling primarily as a way to get the AI aligned with what I wanted. Working with my colleague has made me appreciate that there is another kind of alignment that matters just as much: alignment between the people involved.
 
 We may both agree that we want to build a particular feature, but that does not necessarily mean we have the same understanding of its behaviour, its boundaries or the architecture behind it. The grilling process helps bring those differences out into the open before we start implementing anything.
 
@@ -156,7 +156,7 @@ When I started this journey, I was interested in how I could get AI to develop s
 
 I am still interested in that, but I have come to appreciate that the experience around the automation is just as important as the automation itself.
 
-I can have a conversation about a failed job, inspect the systems involved, understand the source code, document a decision and create an issue without spending the entire process switching between applications. I can also have that conversation with Rafael and use AI to help us clarify what we are trying to achieve together.
+I can have a conversation about a failed job, inspect the systems involved, understand the source code, document a decision and create an issue without spending the entire process switching between applications. I can also have that conversation with my colleague and use AI to help us clarify what we are trying to achieve together.
 
 I have not stopped being an engineer. I still need to understand the architecture, challenge assumptions, validate the evidence and own the decisions. What has changed is the way I interact with the systems and people around me.
 
