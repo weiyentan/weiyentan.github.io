@@ -121,30 +121,7 @@ Once that understanding is captured in documentation and translated into impleme
 
 The way I currently think about the relationship is something like this:
 
-```text
-         Engineers
-    Voice / shared rooms
-            |
-            v
-        Outer loop <------> Shared knowledge
-    Conversational agents  Confluence / Git
-            |
-            +-------------> MCP / CLI tools
-            |                   |
-            |              Inspect evidence
-            |                   ^
-            v                   |
-     Agreed decisions           |
-       and issues               |
-            |                   |
-            v                   |
-        Inner loop              |
-     Kafka / EDA / AWX          |
-            |                   |
-            v                   |
-    OpenCode development        |
-         and review ------------+
-```
+![The inner and outer loops: engineers, conversational agents, shared knowledge, MCP and CLI tools, agreed decisions, execution and feedback]({{ '/images/afk-inner-outer-loops.svg' | relative_url }})
 
 The inner loop is where defined work gets executed. The outer loop is where I investigate, make decisions, collaborate with other people and decide what work should enter the system next. The results from execution become evidence that I can use in subsequent conversations.
 
