@@ -97,11 +97,13 @@ For me, the useful question is not simply which model is best. It is what I am a
 
 ## Engineering Together
 
-Another part of this journey has been learning how to use AI when working with another person.
+Another part of this journey has been learning how to use AI when working with another person. ChatGPT works well for much of my individual outer-loop work, but when it comes to bringing an AI into a shared conversation, tools such as OpenClaw, OpenBot and Hermes Agent give us other ways to collaborate.
 
-My friend Rafael and I have been using OpenBot in shared rooms and channels. Rather than each of us having a separate conversation with our own AI and then trying to reconcile the results, we can discuss an idea together with an AI participating in the same conversation.
+Rather than each of us having a separate conversation with our own AI and then trying to reconcile the results, Rafael and I can discuss an idea together with an AI participating in the same conversation.
 
-I have also been applying [Matt Pocock's skills](https://github.com/mattpocock/skills), particularly `grill-with-docs`, to these discussions.
+I tend to think of these tools primarily as outer-loop agents. That does not mean they cannot write code. It means that, in my workflow, their greatest value is in helping us investigate, discuss, design and agree on what needs to be done, rather than acting as the primary mechanism for implementing software. I already have an inner loop built around OpenCode and the engineering processes that support it.
+
+One of the things that has become fundamental to the way we work is [Matt Pocock's skills](https://github.com/mattpocock/skills), particularly `grill-with-docs`.
 
 I previously thought about grilling primarily as a way to get the AI aligned with what I wanted. Working with Rafael has made me appreciate that there is another kind of alignment that matters just as much: alignment between the people involved.
 
@@ -109,7 +111,11 @@ We may both agree that we want to build a particular feature, but that does not 
 
 The AI can ask questions, challenge assumptions and help us document what we agree on. It is not there to decide which of us is right. It helps us reach a shared understanding and preserve the reasoning behind our decisions.
 
-Once that understanding is captured in documentation and translated into implementation issues, the inner loop can take over.
+What has surprised me is how much this improves subsequent conversations as well. When we return to a subject later, the AI can refer to the decisions, terminology and context we have already captured in the Git repository. We do not have to start from scratch every time or hope that the agent remembers what we meant.
+
+It almost feels as though the AI has become smarter. The underlying model may not have changed at all, but its understanding of our project has. It has durable artefacts that explain not only what we are building, but also why we have chosen to build it that way. In our experience, that makes its responses more accurate and better aligned with what we actually want.
+
+Once that understanding is captured in documentation and translated into implementation issues, the inner loop can take over. The quality of that handover matters just as much as the quality of the code that comes out of it.
 
 ## Bringing the Two Loops Together
 
@@ -121,7 +127,7 @@ The way I currently think about the relationship is something like this:
             |
             v
         Outer loop <------> Shared knowledge
-    ChatGPT / OpenBot       Confluence / Git
+    Conversational agents  Confluence / Git
             |
             +-------------> MCP / CLI tools
             |                   |
