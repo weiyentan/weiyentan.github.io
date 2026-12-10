@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">The Inner and Outer Loops</title>
+<desc id="desc">Engineers use voice and shared rooms to interact with conversational agents. The outer loop exchanges knowledge with Confluence and Git and uses MCP and CLI tools to inspect evidence. Agreed decisions and issues enter the inner loop, where Kafka, EDA and AWX orchestrate OpenCode development and review. Execution results return through the tools to inform the next conversation.</desc>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#172b42"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#20796e"/></marker></defs>
+<rect width="1200" height="700" rx="26" fill="#faf7f1"/>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#172b42">
+<text x="600" y="61" text-anchor="middle" font-size="38" font-weight="750">The Inner and Outer Loops</text>
+<path d="M450 77H750" stroke="#a9c9e8" stroke-width="4" stroke-linecap="round"/>
+<rect x="390" y="104" width="420" height="103" rx="18" fill="#efedf9" stroke="#7872a2" stroke-width="2"/>
+<g fill="none" stroke="#172b42" stroke-width="2.8" stroke-linejoin="round"><ellipse cx="440" cy="133" rx="21" ry="9"/><path d="M419 133v33c0 12 42 12 42 0v-33M419 145c0 12 42 12 42 0M419 156c0 12 42 12 42 0"/><rect x="451" y="148" width="29" height="28" rx="3" fill="#efedf9"/><path d="m460 156-5 6 5 6m9-12 5 6-5 6"/></g>
+<text x="505" y="145" font-size="25" font-weight="700">Shared knowledge</text><text x="505" y="176" font-size="21">Confluence / Git</text>
+<path d="M600 213V255" stroke="#172b42" stroke-width="2.7" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="25" y="265" width="285" height="112" rx="17" fill="#fff1df" stroke="#b89b73" stroke-width="2"/>
+<g stroke="#172b42" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="62" cy="301" r="9"/><circle cx="84" cy="294" r="11"/><circle cx="106" cy="301" r="9"/><path d="M48 335v-6q0-17 14-17M120 335v-6q0-17-14-17M66 340v-8q0-23 18-23t18 23v8Z" fill="#e0c79d"/></g>
+<text x="135" y="305" font-size="23" font-weight="700">Engineers</text><text x="135" y="332" font-size="18">Voice / shared</text><text x="135" y="354" font-size="18">rooms</text>
+<path d="M315 321H362" stroke="#172b42" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="370" y="259" width="460" height="124" rx="21" fill="#e0effb" stroke="#2877aa" stroke-width="2.5"/>
+<g stroke="#174b76" fill="#f5fbff" stroke-width="2.8" stroke-linejoin="round"><path d="M407 310h34q12 0 12 12v13q0 12-12 12h-15l-13 10v-10h-6q-12 0-12-12v-13q0-12 12-12Z"/><path d="M429 283h36q13 0 13 13v16q0 13-13 13h-6v11l-14-11h-16q-13 0-13-13v-16q0-13 13-13Z"/><circle cx="433" cy="304" r="1.8" fill="#174b76"/><circle cx="447" cy="304" r="1.8" fill="#174b76"/><circle cx="461" cy="304" r="1.8" fill="#174b76"/></g>
+<text x="502" y="310" font-size="32" font-weight="750">Outer loop</text><text x="502" y="346" font-size="23">Conversational agents</text>
+<rect x="890" y="265" width="285" height="112" rx="17" fill="#e9eff8" stroke="#7894b9" stroke-width="2"/>
+<path d="M835 305H883M883 338H835" stroke="#172b42" stroke-width="2.7" marker-end="url(#a)"/>
+<g stroke="#172b42" stroke-width="2.6" fill="none" stroke-linejoin="round"><rect x="908" y="289" width="54" height="52" rx="7" fill="#d2e5f6"/><path d="M908 303h54m-44 12 8 7-8 7m15 0h14"/><circle cx="918" cy="296" r="1" fill="#172b42"/><circle cx="926" cy="296" r="1" fill="#172b42"/></g>
+<text x="976" y="306" font-size="20" font-weight="700">MCP / CLI tools</text><text x="976" y="333" font-size="18">Inspect evidence</text>
+<path d="M600 385V410" stroke="#172b42" stroke-width="2.7"/>
+<rect x="402" y="410" width="396" height="43" rx="21" fill="#e7e1f4"/>
+<text x="600" y="438" text-anchor="middle" font-size="20" font-weight="650">Agreed decisions and issues</text>
+<path d="M600 453V480" stroke="#172b42" stroke-width="2.7" marker-end="url(#a)"/>
+<rect x="290" y="486" width="620" height="178" rx="24" fill="#def2e9" stroke="#2b9181" stroke-width="2.5"/>
+<text x="600" y="528" text-anchor="middle" font-size="32" font-weight="750">Inner loop</text>
+<text x="600" y="555" text-anchor="middle" font-size="21">Kafka / EDA / AWX</text>
+<g fill="#f5fcfa" stroke="#245d61" stroke-width="2.7"><rect x="331" y="574" width="75" height="18" rx="7"/><rect x="331" y="597" width="75" height="18" rx="7"/><rect x="331" y="620" width="75" height="18" rx="7"/><circle cx="393" cy="583" r="2" fill="#245d61"/><circle cx="393" cy="606" r="2" fill="#245d61"/><circle cx="393" cy="629" r="2" fill="#245d61"/></g>
+<path d="M430 606H492" stroke="#20796e" stroke-width="3" marker-end="url(#b)"/>
+<g stroke="#245d61" stroke-width="2.7" fill="#f5fcfa" stroke-linejoin="round"><rect x="510" y="574" width="76" height="63" rx="7"/><path d="M510 588h76" fill="none"/><path d="m536 599-10 10 10 10m24-20 10 10-10 10m-8-23-9 26" fill="none"/></g>
+<text x="610" y="598" font-size="23" font-weight="700">OpenCode</text><text x="610" y="624" font-size="19">Development and review</text>
+<path d="M913 595H1009Q1034 595 1034 570V383" fill="none" stroke="#20796e" stroke-width="3.5" marker-end="url(#b)"/>
+<rect x="956" y="449" width="157" height="60" rx="12" fill="#d3ece4"/>
+<text x="1034" y="474" text-anchor="middle" font-size="18" font-weight="650" fill="#155d54">Execution</text><text x="1034" y="496" text-anchor="middle" font-size="18" font-weight="650" fill="#155d54">results</text>
+</g></svg>
