@@ -82,18 +82,13 @@ There are now two complementary levels of memory: repository-level context for i
 
 ## A Note on Models and Cost
 
-One side effect of separating the inner and outer loops is that I do not need to use the same model for everything.
+One benefit of separating the inner and outer loops is that I do not need to use the most capable model for every task.
 
-I see a lot of discussion about which model is the most capable, and complaints about changes to ChatGPT's usage limits or model availability. My own experience is somewhat different.
+For my outer-loop work, I use ChatGPT Luna. The agent is grounded in my environment through MCP tools and the documentation I have built up in repositories and Confluence. It can retrieve current information about my systems and find the relevant decisions and context instead of relying only on what the model already knows or remembers. With that grounding, Luna is enough for the conversations I have about investigating, planning, discussing and operating my AFK system.
 
-I am not primarily using ChatGPT to perform the heavy programming work. Much of that workload, and the associated token consumption, is handled through OpenCode using models such as DeepSeek. ChatGPT is primarily my conversational interface for investigating, planning, discussing and operating the system.
+The heavier programming work is handled through OpenCode, using models such as DeepSeek. I choose a model based on the work I need it to do. More difficult reasoning can benefit from a stronger model, but I do not need to use one by default for every part of the workflow.
 
-Because I have grounded that interface with MCP tools and shared documentation, I often find that a lighter model is sufficient for the work I am asking it to do. More complicated investigations still benefit from stronger reasoning when necessary.
-
-I have not personally experienced the same loss of useful functionality that some people describe. That is not a claim that other people's experiences are wrong. It reflects the way I have distributed the work between the two loops.
-
-For me, the useful question is not simply which model is best. It is what I am asking the model to do, and what context and tools I have given it to do that work.
-
+For me, the useful question is not simply which model is best. It is what I am asking it to do, and whether I have given it the tools and context it needs.
 ## Engineering Together
 
 Another part of this journey has been learning how to use AI when working with another person. ChatGPT works well for much of my individual outer-loop work, but when it comes to bringing an AI into a shared conversation, tools such as OpenClaw, OpenBot and Hermes Agent give us other ways to collaborate.
